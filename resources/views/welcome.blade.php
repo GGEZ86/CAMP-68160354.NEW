@@ -7,7 +7,9 @@
 </head>
 <body>
 
+
     <form action="#" method="post" enctype="multipart/form-data">
+        <h1 style="text-align: center; margin-bottom: 20px;">Workshop#HTML-FORM</h1>
         <table>
             <tr>
                 <td><label for="firstname">ชื่อ</label></td>
