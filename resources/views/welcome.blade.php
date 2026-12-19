@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="th">
 <head>
-     <link rel="stylesheet" href="{{ asset('assets/form-style') }}">
+     <link rel="stylesheet" href="{{ asset('assets/form-style.css') }}">
     <meta charset="UTF-8">
     <title>แบบฟอร์มข้อมูลส่วนตัว</title>
 </head>
