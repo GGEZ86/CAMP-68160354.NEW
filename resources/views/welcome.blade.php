@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="th">
 <head>
+     <link rel="stylesheet" href="{{ asset('assets/form-style') }}">
     <meta charset="UTF-8">
     <title>แบบฟอร์มข้อมูลส่วนตัว</title>
 </head>
@@ -78,6 +79,5 @@
 
 </body>
 </html>
-```[cite: 1]
 
-*หมายเหตุ: ในส่วนของ `<select>` (สีที่ชอบ) สามารถเพิ่มหรือแก้ไข `<option>` สีอื่นๆ ได้ตามต้องการครับ*
+
