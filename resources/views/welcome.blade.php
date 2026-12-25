@@ -6,7 +6,7 @@
     <title>แบบฟอร์มข้อมูลส่วนตัว</title>
 </head>
 <body>
-
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
 
     <form action="#" method="post" enctype="multipart/form-data">
         <h1 style="text-align: center; margin-bottom: 20px;">Workshop CSS-JS</h1>
@@ -78,6 +78,7 @@
             </tr>
         </table>
     </form>
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
 
 </body>
 </html>
